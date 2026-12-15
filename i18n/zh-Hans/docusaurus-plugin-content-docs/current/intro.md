@@ -30,6 +30,11 @@ ReGameDLL_CS 是对 Counter-Strike GameDLL 重新工程化后的版本，为服�
 
 ReAPI 是一个 AMX Mod X 模块，为 ReHLDS、ReGameDLL 和 Metamod 插件（例如 ReUnion、ReVoice）提供 API。
 
+
+### 第三方 Metamod 插件
+
+[WHBlocker](./third-party/WHBlocker/index.md) 是 s1lent 发布的历史服务器可见性插件。社区归档和兼容性限制不属于 ReHLDS 维护项目。
+
 ## 为什么选择 ReHLDS 系列项目？
 
 ReHLDS 套件面向希望获得更多控制权、更高稳定性和高级定制能力的 HLDS 服务器管理员、模组开发者及其他开发人员。在专业开发者的持续维护和社区贡献下，ReHLDS 组件可靠且兼容性良好，非常适合用于维护满足当今游戏需求的高性能服务器。
