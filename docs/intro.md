@@ -30,6 +30,11 @@ ReGameDLL_CS is a re-engineered version of the Counter-Strike GameDLL, providing
 
 ReAPI is a AMXModX module providing APIs for ReHLDS, ReGameDLL, and Metamod plugins (e.g., ReUnion, ReVoice).
 
+
+### Third-party Metamod plugins
+
+[WHBlocker](./third-party/WHBlocker/index.md) is a historical server-side visibility plugin published by s1lent. The community archive and compatibility limits are documented separately from ReHLDS-maintained projects.
+
 ## Why Choose ReHLDS Projects?
 
 The ReHLDS suite is intended for server administrators, modders, and developers who want more control, improved stability, and advanced customization options for their HLDS-based servers. With regular updates and contributions from dedicated developers, ReHLDS components are reliable, compatible, and ideal for maintaining high-performance servers for today’s gaming needs.
